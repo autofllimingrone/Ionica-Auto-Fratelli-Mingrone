@@ -1,0 +1,19 @@
+{
+  "titolo": "PANDA CROSS 1.3 MJT 4x4",
+  "prezzo": 13900,
+  "kilometri": 182000,
+  "anno": 2018,
+  "alimentazione": "Diesel",
+  "cambio": "Manuale",
+  "cilindrata": 1300,
+  "potenza": 95,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/325d7301-324a-4e81-a8b7-286df745bc43.webp",
+    "/assets/img/veicoli/f78785a5-df6e-4701-bfcd-6a2d704f6895.webp",
+    "/assets/img/veicoli/bbcc8acc-6ed7-44ee-bc51-1f62c2c5b38e.webp",
+    "/assets/img/veicoli/8bfca54e-6228-4e4e-b42b-d7ad7b52f2a0.webp",
+    "/assets/img/veicoli/aba9934b-db11-49b0-b3bd-c778b5611e63.webp"
+  ]
+}
