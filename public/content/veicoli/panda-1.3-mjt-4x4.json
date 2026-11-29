@@ -1,0 +1,23 @@
+{
+  "titolo": "PANDA  1.3 MJT 4x4",
+  "prezzo": 9999,
+  "kilometri": 184000,
+  "anno": 2014,
+  "alimentazione": "Diesel",
+  "cambio": "Manuale",
+  "cilindrata": 1300,
+  "potenza": 95,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/0ae054f0-92a8-453e-bab0-782990ab23f8.webp",
+    "/assets/img/veicoli/3bd8604a-106c-481f-9b00-7db3cfb42d74.webp",
+    "/assets/img/veicoli/4f1303e3-f65d-4615-9b67-c24c30b02c13.webp",
+    "/assets/img/veicoli/f6fa1434-1ff4-40f8-a70d-13d6debb4150.webp",
+    "/assets/img/veicoli/70f7e04a-c885-4986-9f3d-09ab05d1c08e.webp",
+    "/assets/img/veicoli/ee6b3aca-52ef-4e73-a2e1-d2312077333c.webp",
+    "/assets/img/veicoli/b0bcef37-9857-4685-9aa7-e996bd2c5d36.webp",
+    "/assets/img/veicoli/fe2ea432-4dad-4b85-a6ba-6d34cd7329e2.webp",
+    "/assets/img/veicoli/4a7a2372-459a-4855-822f-a2030e3b4c0c.webp"
+  ]
+}
