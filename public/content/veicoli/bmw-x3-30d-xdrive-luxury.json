@@ -1,0 +1,23 @@
+{
+  "titolo": "BMW X3 30D XDRIVE LUXURY",
+  "prezzo": 26000,
+  "kilometri": 240000,
+  "anno": 2018,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 3000,
+  "potenza": 265,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/8d968db9-52f7-4fc9-9b75-1d7cfca3d112.webp",
+    "/assets/img/veicoli/cbfe5fed-3a59-4c34-a0a4-1d0332d2408a.webp",
+    "/assets/img/veicoli/21041abf-6ab5-46df-a152-6f6f1f1a155e.webp",
+    "/assets/img/veicoli/736af45a-4c8f-4cb2-9451-362953e8e0aa.webp",
+    "/assets/img/veicoli/e13ba782-a4a4-42e4-b7b0-d527ac7ab882.webp",
+    "/assets/img/veicoli/71c6dd79-f485-4129-bcd6-3305f2d5fa26.webp",
+    "/assets/img/veicoli/43f11fbc-92f5-4905-ba20-f544fe771f7e.webp",
+    "/assets/img/veicoli/91a2a697-7df9-4ec3-b187-40e7e0de8f55.webp",
+    "/assets/img/veicoli/a62d7182-bb29-4b83-a3b7-b72bc301b975.webp"
+  ]
+}
