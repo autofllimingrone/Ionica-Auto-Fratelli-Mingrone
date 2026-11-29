@@ -1,0 +1,24 @@
+{
+  "titolo": "DS7 CROSSBACK CHIC",
+  "prezzo": 20900,
+  "kilometri": 91,
+  "anno": 2021,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 1500,
+  "potenza": 130,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/9f676a86-1353-419e-8a7b-c51a0137e6b0.webp",
+    "/assets/img/veicoli/f4a6c60c-a1d1-4bc3-8f06-14ea2383e5a9.webp",
+    "/assets/img/veicoli/37cb01e4-923c-4fef-9341-ebcd5af80da5.webp",
+    "/assets/img/veicoli/c23300e3-b9cb-4d11-9eb7-4c73dd5b3e4e.webp",
+    "/assets/img/veicoli/08224d67-a8ee-415c-8063-80a1d3f64db0.webp",
+    "/assets/img/veicoli/5640cf5e-e76f-404f-ab2a-f9a56d499f3c.webp",
+    "/assets/img/veicoli/6bc8addf-31f5-43a1-94d6-9240577a5938.webp",
+    "/assets/img/veicoli/a1e2d981-4466-4d28-a165-141bc4620974.webp",
+    "/assets/img/veicoli/92f5669b-a737-4399-8375-c47167b54b57.webp",
+    "/assets/img/veicoli/74c80701-8c13-4097-a780-bb836dee44f4.webp"
+  ]
+}
