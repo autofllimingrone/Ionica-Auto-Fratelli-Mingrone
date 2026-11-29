@@ -1,0 +1,23 @@
+{
+  "titolo": "AUDI A3 30 TDI S-TRONIC",
+  "prezzo": 21000,
+  "kilometri": 151000,
+  "anno": 2022,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 2000,
+  "potenza": 116,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/a7db0bc7-68f5-4267-a61e-a1ab7dfe79fc.webp",
+    "/assets/img/veicoli/087080f2-2962-4839-ad66-ee6546da3b2e.webp",
+    "/assets/img/veicoli/4c1be355-f60f-4fab-8bc0-9c69e48594db.webp",
+    "/assets/img/veicoli/1668ae60-b586-4d1a-b16f-8155cabe10ef.webp",
+    "/assets/img/veicoli/3a04d683-6294-455c-bd48-71fac2ee9787.webp",
+    "/assets/img/veicoli/ee7256a3-8e3d-437e-84e8-d999fbc1db39.webp",
+    "/assets/img/veicoli/8f3d9cf6-3d01-40a3-84b4-39d485ed714f.webp",
+    "/assets/img/veicoli/96e89080-84da-4aa1-81b5-06141c7b6867.webp",
+    "/assets/img/veicoli/b4ac6802-2c6e-4432-9a09-b45d4b68225a.webp"
+  ]
+}
