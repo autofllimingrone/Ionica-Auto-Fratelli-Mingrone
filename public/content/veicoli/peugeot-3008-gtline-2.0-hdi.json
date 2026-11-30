@@ -1,0 +1,21 @@
+{
+  "titolo": "PEUGEOT 3008 GTline 2.0 Hdi",
+  "prezzo": 15900,
+  "kilometri": 168000,
+  "anno": 2018,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 2000,
+  "potenza": 180,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/IMG_8484-1.webp",
+    "/assets/img/veicoli/IMG_8485.webp",
+    "/assets/img/veicoli/IMG_8486-1.webp",
+    "/assets/img/veicoli/IMG_8487-1.webp",
+    "/assets/img/veicoli/IMG_8490-1.webp",
+    "/assets/img/veicoli/IMG_8489-1.webp",
+    "/assets/img/veicoli/IMG_8488-1.webp"
+  ]
+}
