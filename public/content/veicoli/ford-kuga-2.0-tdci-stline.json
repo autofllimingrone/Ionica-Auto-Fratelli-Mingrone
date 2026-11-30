@@ -1,0 +1,21 @@
+{
+  "titolo": "FORD KUGA 2.0 TDci STline",
+  "prezzo": 12000,
+  "kilometri": 190000,
+  "anno": 2019,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 2000,
+  "potenza": 120,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/IMG_8475-1.webp",
+    "/assets/img/veicoli/IMG_8476.webp",
+    "/assets/img/veicoli/IMG_8478-1.webp",
+    "/assets/img/veicoli/IMG_8477.webp",
+    "/assets/img/veicoli/IMG_8482-1.webp",
+    "/assets/img/veicoli/IMG_8483.webp",
+    "/assets/img/veicoli/IMG_8481.webp"
+  ]
+}
