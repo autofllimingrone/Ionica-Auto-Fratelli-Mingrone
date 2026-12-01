@@ -1,0 +1,23 @@
+{
+  "titolo": "PEGEUOT 3008 1.5 BlueHDi ALLURE",
+  "prezzo": 18900,
+  "kilometri": 156000,
+  "anno": 2021,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 1500,
+  "potenza": 131,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/4fa6e4b4-52aa-4874-877b-44f81842f86e-1.webp",
+    "/assets/img/veicoli/27e30c07-f96b-4e38-a974-6a5754366d9b-1.webp",
+    "/assets/img/veicoli/4b293f21-40c7-44c8-af65-e9eb0c8e57c7-1.webp",
+    "/assets/img/veicoli/b87710d1-a63d-419f-886d-c1444b5cf06d-1.webp",
+    "/assets/img/veicoli/eeb1e192-978b-41ec-9358-841ea871edfb.webp",
+    "/assets/img/veicoli/51141c89-1356-4db8-99b2-84eaaf7d887c.webp",
+    "/assets/img/veicoli/1de990dc-7890-49f2-aca7-68c6e5bf9174-1.webp",
+    "/assets/img/veicoli/4ddd1279-abd4-4826-a471-051c6c90bb33.webp",
+    "/assets/img/veicoli/568a16c5-4e1e-4365-99ca-4175048208da.webp"
+  ]
+}
