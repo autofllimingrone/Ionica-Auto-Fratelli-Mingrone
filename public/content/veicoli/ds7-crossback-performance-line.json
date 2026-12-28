@@ -1,0 +1,25 @@
+{
+  "titolo": "DS7 CROSSBACK PERFORMANCE LINE",
+  "prezzo": 24,
+  "kilometri": 100000,
+  "anno": 2023,
+  "alimentazione": "Diesel",
+  "cambio": "Automatico",
+  "cilindrata": 1500,
+  "potenza": 130,
+  "kilowatt": null,
+  "info": "",
+  "galleria": [
+    "/assets/img/veicoli/1f77a5e8-1a50-45f5-b0bc-d27827aac341.webp",
+    "/assets/img/veicoli/805243a7-2c79-46ce-8b6e-68f498e624b6.webp",
+    "/assets/img/veicoli/4d182f5c-c222-4dfd-ad3b-c6497a1c2858.webp",
+    "/assets/img/veicoli/cc1d4521-2065-4ee4-ad31-d18d5c1de333.webp",
+    "/assets/img/veicoli/3bf9ecb5-0aba-4cb7-a933-ff1ad210e5e3.webp",
+    "/assets/img/veicoli/49fbccbf-2802-43a5-8545-1c0da4c3611b.webp",
+    "/assets/img/veicoli/4430b9d4-d2fd-4d7b-8ac5-7a5b535e0206.webp",
+    "/assets/img/veicoli/6062570a-1cc2-4d8f-83df-c532019ad793.webp",
+    "/assets/img/veicoli/ada49c1c-62e3-4a20-bd72-d1f2b4140b66.webp",
+    "/assets/img/veicoli/f4a0384b-09f7-447d-9e4f-58a16704c875.webp",
+    "/assets/img/veicoli/d1a3610c-8af9-4d00-9e15-43da7228d4e2.webp"
+  ]
+}
